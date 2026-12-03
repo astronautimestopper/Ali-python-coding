@@ -27,28 +27,23 @@ mission_count = str(mission_count)
 print("typecasting has been succesful")
 agent_number = str(agent_number)
 print("typecasting has been succesful")
-'''
-4) Convert values into text.
-   a) Use `str()` to convert numbers into strings.
-   b) Convert the Boolean value into text.
-   c) Print the converted values and their new data types.
 
-5) Create a secret code name.
-   a) Use slicing to get the first three letters of the name.
-   b) Use negative indexing to get the last letter.
-   c) Join both parts to create the code name.
 
-6) Reverse the gadget name.
-   a) Use slicing with `[::-1]` to reverse the gadget text.
-   b) Print the reversed gadget name.
+first_letter =a[1:4] 
+last_letter =a[-1:-3]
+code_name = first_letter + last_letter
+print(code_name)
+print(first_letter)
+print(last_letter)
+reversed_gadget = b[::-1]
+print(reversed_gadget)
 
-7) Build the badge message.
-   a) Create separate lines for the agent badge.
-   b) Use string concatenation to join text and variables.
-   c) Use `.upper()` to make important badge text uppercase.
+badge_line1 = "Agent:" + code_name.upper()
+badge_line2 = "ID:" + agent_number.upper()
+badge_line3 = "Speed:" + speed_rating.upper()
+badge_line4 = "Gadget Code:" + reversed_gadget.upper()
 
-8) Print the secret agent badge.
-   a) Print a badge heading.
-   b) Print all badge lines one by one.
-   c) Print a closing line to complete the badge.
-'''
+print(badge_line1)
+print(badge_line2)
+print(badge_line3)
+print(badge_line4 ,end = "-super secret agency bureau-")
