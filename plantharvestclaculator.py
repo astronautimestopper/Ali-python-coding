@@ -39,5 +39,5 @@ tax = total-30/100
 print("After Taxes: ", tax)
 
 #final bags
-bags = total // 25
+bags = tax // 25
 print("Final bags packed: ", bags)
