@@ -40,4 +40,4 @@ print("After Taxes: ", tax)
 
 #final bags
 bags = tax // 25
-print("Final bags packed: ", bags)
+ 
